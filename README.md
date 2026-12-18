@@ -1,4 +1,4 @@
-# 17:13 After-School Strange Records
+# ProjectH
 
 A single-player stealth horror game in which a high school student plays deadly games of tag against creatures from Korean folklore. Made with Unity.
 
